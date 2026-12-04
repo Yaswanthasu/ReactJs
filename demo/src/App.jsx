@@ -5,7 +5,7 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 import MemberCard from './Components/MemberCard'
 import {team} from 'A:/ReactJs/demo/src/data/data.js'
-
+import StateDemo from './Components/StateDemo'
 function App() {
   const [count, setCount] = useState(0)
 
@@ -21,6 +21,8 @@ function App() {
           return <MemberCard name = {member.name} rollNo={member.rollNo} department={member.department}/>
         })
       }
+      <br />
+      <StateDemo />
     </>
   )
 }
